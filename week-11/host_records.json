@@ -1,0 +1,16 @@
+{
+  "hosts": [
+    {
+      "hostname": "lab-01",
+      "status": "online"
+    },
+    {
+      "hostname": "lab-02",
+      "status": "offline"
+    },
+    {
+      "hostname": "lab-03",
+      "status": "online"
+    }
+  ]
+}

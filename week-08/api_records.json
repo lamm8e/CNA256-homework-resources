@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "id": 101,
+      "hostname": "lab-ubuntu-01",
+      "status": "online",
+      "alerts": 0
+    },
+    {
+      "id": 102,
+      "hostname": "lab-ubuntu-02",
+      "status": "offline",
+      "alerts": 2
+    },
+    {
+      "id": 103,
+      "hostname": "lab-ubuntu-03",
+      "status": "online",
+      "alerts": 1
+    }
+  ]
+}

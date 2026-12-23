@@ -1,0 +1,12 @@
+{
+  "sha256_reputation": {
+    "8107ab6da24747d5cc274c26d5c1c5f469d137b047f0075c5c4ce5a256718ef4": {
+      "classification": "known",
+      "label": "Classroom benign sample"
+    },
+    "566245c74a9bef36d798f0f62a95fa361d59cb37704acc8c4fe1a07fcedcc4f8": {
+      "classification": "known",
+      "label": "Classroom benign sample"
+    }
+  }
+}
